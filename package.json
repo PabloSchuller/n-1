@@ -1,0 +1,8 @@
+{
+  "name": "knn-similar-tickets",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test ts/"
+  }
+}
